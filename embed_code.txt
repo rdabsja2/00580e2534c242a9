@@ -1,0 +1,9 @@
+Video URL:
+https://rdabsja2.github.io/player/?list=https://raw.githubusercontent.com/rdabsja2/00580e2534c242a9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://rdabsja2.github.io/player/?list=https://raw.githubusercontent.com/rdabsja2/00580e2534c242a9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/c850a566046fbbd71a0e95f7aedf9e92.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/bfd19f836f8128b7a849586420f4ccd6.ass
